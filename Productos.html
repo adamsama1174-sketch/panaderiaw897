@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panadería El Horno Dorado</title>
+    <link rel="stylesheet" href="C:css/prod.css">
+    <link rel="stylesheet" href="css/estilo.css">
+
+</head>
+<body>
+
+    <header>
+        <h1>Panadería y Repostería Alfonso</h1>
+        <p>Sabor que enamora, dulzura que mejora</p>
+    </header>
+
+    <nav>
+       <a href="index.html#inicio">Inicio</a>
+<a href="index.html#nosotros">Nosotros</a>
+<a href="Productos.html">Productos</a>
+<a href="contacto.html">Contacto</a>
+
+    </nav>
+    
+    <section id="productos" class="productos-section">
+
+    <h2>Nuestros Productos</h2>
+
+    <div class="products">
+
+        <!-- Pastel de Fresas -->
+        <div class="product-card">
+
+            <img src="imagenes/pastel-de-fresas2.webp" alt="Pastel de fresas">
+
+            <div class="product-info">
+                <h3>Pastel de Fresas</h3>
+
+                <p>
+                    Delicioso pastel de vainilla con crema
+                    y fresas frescas.
+                </p>
+
+                <span class="precio">RD$ 850</span>
+
+                <a href="#contacto" class="btn-producto">
+                    Pedir ahora
+                </a>
+            </div>
+
+        </div>
+
+
+        <!-- Donas -->
+        <div class="product-card">
+
+            <img src="imagenes/donas.webp" alt="Donas">
+
+            <div class="product-info">
+                <h3>Donas</h3>
+
+                <p>
+                    Donas suaves y esponjosas con diferentes
+                    sabores y coberturas.
+                </p>
+
+                <span class="precio">RD$ 75</span>
+
+                <a href="#contacto" class="btn-producto">
+                    Pedir ahora
+                </a>
+            </div>
+
+        </div>
+
+
+        <!-- Pizza -->
+        <div class="product-card">
+
+            <img src="imagenes/pizza.webp" alt="Pizza">
+
+            <div class="product-info">
+                <h3>Pizza</h3>
+
+                <p>
+                    Pizza recién horneada con queso,
+                    salsa y deliciosos ingredientes.
+                </p>
+
+                <span class="precio">RD$ 450</span>
+
+                <a href="#contacto" class="btn-producto">
+                    Pedir ahora
+                </a>
+            </div>
+
+        </div>
+
+
+        <!-- Pan -->
+        <div class="product-card">
+
+            <img src="imagenes/pan artesanal.webp" alt="Pan artesanal">
+
+            <div class="product-info">
+                <h3>Pan Artesanal</h3>
+
+                <p>
+                    Pan recién horneado, suave por dentro
+                    y dorado por fuera.
+                </p>
+
+                <span class="precio">RD$ 250</span>
+
+                <a href="#contacto" class="btn-producto">
+                    Pedir ahora
+                </a>
+            </div>
+
+        </div>
+
+
+        <!-- Coconete -->
+        <div class="product-card">
+
+            <img src="imagenes/pan-de-yema_web.jpg.webp" alt="Coconete">
+
+            <div class="product-info">
+                <h3>Pan de yema</h3>
+
+                <p>
+                    Dulce tradicional de coco con un
+                    delicioso sabor casero.
+                </p>
+
+                <span class="precio">RD$ 100</span>
+
+                <a href="#contacto" class="btn-producto">
+                    Pastel de chocolate
+                </a>
+            </div>
+
+        </div>
+
+
+        <!-- Torta -->
+        <div class="product-card">
+
+            <img src="imagenes/Pastel de chocolate.webp" alt="Torta">
+
+            <div class="product-info">
+                <h3>Pastel de chocolate</h3>
+
+                <p>
+                    Tortas personalizadas para cumpleaños
+                    y ocasiones especiales.
+                </p>
+
+                <span class="precio">Desde RD$ 1,000</span>
+
+                <a href="#contacto" class="btn-producto">
+                    Pedir ahora
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<style>
+    /* ================= PRODUCTOS ================= */
+
+.productos-section {
+    text-align: center;
+}
+
+.productos-section h2 {
+    margin-bottom: 30px;
+}
+
+/* Contenedor de tarjetas */
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Tarjeta */
+
+.product-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+
+    transition: all 0.3s ease;
+
+    text-align: left;
+}
+
+/* Efecto al pasar el mouse */
+
+.product-card:hover {
+    transform: translateY(-10px);
+
+    box-shadow: 0 12px 25px rgba(0,0,0,0.18);
+}
+
+/* Imagen */
+
+.product-card > img {
+    width: 100%;
+    height: 230px;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover > img {
+    transform: scale(1.05);
+}
+
+/* Información */
+
+.product-info {
+    padding: 20px;
+}
+
+.product-info h3 {
+    color: #5d4037;
+
+    font-size: 1.4rem;
+
+    margin-bottom: 8px;
+}
+
+.product-info p {
+    color: #795548;
+
+    font-size: 0.95rem;
+
+    margin-bottom: 15px;
+
+    min-height: 50px;
+}
+
+/* Precio */
+
+.precio {
+    display: block;
+
+    color: #da426f;
+
+    font-size: 1.3rem;
+
+    font-weight: bold;
+
+    margin-bottom: 15px;
+}
+
+/* Botón */
+
+.btn-producto {
+    display: inline-block;
+
+    background: linear-gradient(
+        45deg,
+        #da426f,
+        #eb7c9d
+    );
+
+    color: white;
+
+    text-decoration: none;
+
+    padding: 10px 20px;
+
+    border-radius: 25px;
+
+    font-weight: bold;
+
+    transition: all 0.3s ease;
+}
+
+.btn-producto:hover {
+    transform: scale(1.05);
+
+    box-shadow: 0 5px 12px rgba(218,66,111,0.3);
+}
+
+
+/* ================= CELULAR ================= */
+
+@media (max-width: 900px) {
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .product-card > img {
+        height: 250px;
+    }
+
+}
+</style>
